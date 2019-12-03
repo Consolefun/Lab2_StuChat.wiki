@@ -1,4 +1,4 @@
-# Welcome to the Lab1_Web_Development wiki!
+# Lab 2 StuChat Report
 
 # Introduction
 
@@ -12,7 +12,7 @@ We were to create a messaging application similar to WhatsApp that included logi
 
 # Approaches
 
-For the student logins/passwords/phone numbers we used FireBase database.
+For the student logins/passwords/phone numbers we used FireBase database. For the rest of the application, we implemented fragments which allow for us to make and combine several "fragments" in one activity to build a multi-panel UI. Not only are we able to build a multi-panel UI, but we are also able to use each fragment more than once in multiple activities. We also used adapters for the messaging and contacts portion so we are able to connect UI components with the source of the data. 
 
 
 # Workflow
