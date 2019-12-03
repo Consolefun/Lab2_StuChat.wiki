@@ -2,7 +2,7 @@
 
 # Introduction
 
-For this lab, we created a multi-functional and responsive messaging android application that is similar to the popular WhatsApp. We were able to use Firebase as our main database to store login information (First name, last name, email, password, and phone number), used fragments to main different functions of the app (Contacts, messages, public accounts), and also used all resources available on Android studio (xml's, drawables, different libraries, etc) to create a functional messaging app. 
+For this lab, we created a multi-functional and responsive messaging android application that is similar to the popular WhatsApp. We were able to use Firebase as our main database to store login information (First name, last name, email, password, profile image, and phone number), used fragments to main different functions of the app (Contacts, messages, public accounts), and also used all resources available on Android studio (xml's, drawables, different libraries, etc) to create a functional messaging app. 
 
 # Objectives
 
@@ -53,7 +53,7 @@ Using a messaging app is fantastic in the sense that you save time. Unlike email
 
 # Conclusion
 
-This lab was aimed to make us apply everything we learned in Module 2 for web development into one project. The StuChat app used everything we learned so far from complex databases to java, xml, and manifest files.
+This lab was aimed to make us apply everything we learned in Module 2 for Mobile development into one project. The StuChat app used everything we learned so far from Firebase to java, xml, and manifest files.
 
 
 
