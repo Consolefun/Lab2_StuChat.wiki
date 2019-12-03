@@ -42,9 +42,9 @@ Able to use the built in camera to save a profile picture
 
 # Implementing
 
+(Screenshots of code)
 Note: Screenshots do not represent the entire code. 
 
-This is a function that we write for the signup. We have if condition to prevent errors from occurring. Then We are using create a user with email and password from Firebase to create the database and the collection. Then store the data into the collection.
 
 
 # Evaluation and Discussion
