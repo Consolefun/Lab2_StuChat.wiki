@@ -94,11 +94,23 @@ Able to see if the user is either online or offline.
 
 
 # Implementing
-
-(Screenshots of code)
 Note: Screenshots do not represent the entire code. 
 
+The below screenshot is a function for the signup. We used a function to create a user with email and password from the firebase.
 
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/13.jpg)
+
+The below code is for error handling 
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/14.jpg)
+
+The below code is the source code for the chat.
+
+(https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/15.jpg)
+
+Also, this is for the user model.
+
+(https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/15.jpg)
 
 # Evaluation and Discussion
 
