@@ -98,19 +98,30 @@ Note: Screenshots do not represent the entire code.
 
 The below screenshot is a function for the signup. We used a function to create a user with email and password from the firebase.
 
-![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/13.jpg)
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/13.JPG)
 
 The below code is for error handling 
 
-![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/14.jpg)
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/14.JPG)
 
 The below code is the source code for the chat.
 
-(https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/15.jpg)
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/15.JPG)
 
 Also, this is for the user model.
 
-(https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/15.jpg)
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/16.JPG)
+
+
+Below is where we have the authentication data in Firebase.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/17.jpg)
+
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/18.jpg)
+
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/19.jpg)
 
 # Evaluation and Discussion
 
