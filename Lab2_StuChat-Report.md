@@ -65,6 +65,12 @@ Shows ongoing chats and you are able to chat back to other users. we have some f
 
 ![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/7.jpg)
 
+
+# Chats
+show from the toolbar the call function where users can have a call.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/20.jpg)
+
 # Contacts
 Shows a list of contacts pulled directly from the phones address book, and shows if this contact has an account by showing active statues.
 
@@ -132,7 +138,17 @@ Using a messaging app is fantastic in the sense that you save time. Unlike email
 This lab was aimed to make us apply everything we learned in Module 2 for Mobile development into one project. The StuChat app used everything we learned so far from Firebase to java, xml, and manifest files.
 
 
+Team Contribution:
+The sign-in and Sign-up was done by William D Hoang (15)-100%
+The public chat was done by Khalid Dhabbah (12)-100%
+The contact from the address book was done by Henri V. Ho (40)-100%
+The friend chat was done by Khalid Dhabbah (12)-100%
+The profile was done by Henri V. Ho (40)-100%
+The call was done by William D Hoang (15)-100%
+Connecting to Firebase and MongoDB was done by Khalid Dhabbah (12)-50% and William D Hoang (15)-50%,
 
+The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (15)-30%, Khalid Dhabbah (12)-10%
+The video was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
 
 
 
