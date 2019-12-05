@@ -15,18 +15,58 @@ For the student logins/passwords/phone numbers we used the FireBase database. Fo
 
 # Workflow
 
+The below figure showcase our workflow for the app. We are using Android studio for the frontend whereas Firebase is used as a backend to store the data.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/workflow.jpg)
+
+# Welcome to StuChat
+
+This screen is where the app starts. The users will be able to register, sign in, or reset the password.
+ 
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/1.jpg)
 
 # Login and Registration
 Implemented by using Firebase database to stored and retrieve the user's first name, last name, email, password, phone number, and also checked for authentication. We implemented the error handling to avoid any crashing.
 
+## Registration 
+
+The users will be able to use register using their email addresses. 
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/2.jpg)
+
+## Login
+
+By using the email address and the password, they will be able to use the StuChat app.
+
+## Reset 
+Let users reset their passwords by sending a link to their emails. 
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/3.jpg)
+
+# Public
+
+Shows a list of people that are registered to the app and you are able to message them.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/4.jpg)
+
+The user will be able to pick anyone and chat.
+
+**Sending a message**
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/5.jpg)
+
+**Receiving a message**
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/6.jpg)
+
+
 # Chats
 Shows ongoing chats and you are able to chat back to other users. we have some features on it like using the Mic to do speech to text.
 
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/7.jpg)
+
 # Contacts
 Shows a list of contacts pulled directly from the phones address book, and shows if this contact has an account by showing registered statues.
-
-# Public
-Shows a list of people that are registered to the app and you are able to message them.
 
 # User Profile
 Shows the user profile and updating the data
