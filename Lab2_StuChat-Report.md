@@ -66,20 +66,33 @@ Shows ongoing chats and you are able to chat back to other users. we have some f
 ![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/7.jpg)
 
 # Contacts
-Shows a list of contacts pulled directly from the phones address book, and shows if this contact has an account by showing registered statues.
+Shows a list of contacts pulled directly from the phones address book, and shows if this contact has an account by showing active statues.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/8.jpg)
+
 
 # User Profile
 Shows the user profile and updating the data
 
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/9.jpg)
+
 # Microphone
 Able to use the built-in microphone to do speech-to-text to create messages.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/10.jpg)
 
 # Camera
 Able to use the built-in camera to save a profile picture
 
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/11.jpg)
+
 # Online/Offline
 
 Able to see if the user is either online or offline.
+
+![image](https://github.com/Consolefun/Lab2_StuChat/blob/master/Documentation/12.jpg)
+
+
 # Implementing
 
 (Screenshots of code)
