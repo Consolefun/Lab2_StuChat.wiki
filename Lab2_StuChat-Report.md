@@ -140,16 +140,23 @@ This lab was aimed to make us apply everything we learned in Module 2 for Mobile
 
 # Team Contribution:
 
-The sign-in and Sign-up was done by William D Hoang (15)-100%
-The public chat was done by Khalid Dhabbah (12)-100%
-The contact from the address book was done by Henri V. Ho (40)-100%
-The friend chat was done by Khalid Dhabbah (12)-100%
-The profile was done by Henri V. Ho (40)-100%
-The call was done by William D Hoang (15)-100%
-Connecting to Firebase and MongoDB was done by Khalid Dhabbah (12)-50% and William D Hoang (15)-50%,
+- The sign-in and Sign-up was done by William D Hoang (15)-100%
 
-The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (15)-30%, Khalid Dhabbah (12)-10%
-The video was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
+- The public chat was done by Khalid Dhabbah (12)-100%
+
+- The contact from the address book was done by Henri V. Ho (40)-100%
+
+- The friend chat was done by Khalid Dhabbah (12)-100%
+
+- The profile was done by Henri V. Ho (40)-100%
+
+- The call was done by William D Hoang (15)-100%
+
+- Connecting to Firebase and MongoDB was done by Khalid Dhabbah (12)-50% and William D Hoang (15)-50%,
+
+- The report and the Wiki were done by Henri V. Ho (40)-70%, William D Hoang (15)-30%, Khalid Dhabbah (12)-10%
+
+- The video was done by Khalid Dhabbah (12)-33.33%, Henri V. Ho (40)-33.33%, and William D Hoang (15)-33.33%
 
 
 
