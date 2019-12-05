@@ -138,7 +138,8 @@ Using a messaging app is fantastic in the sense that you save time. Unlike email
 This lab was aimed to make us apply everything we learned in Module 2 for Mobile development into one project. The StuChat app used everything we learned so far from Firebase to java, xml, and manifest files.
 
 
-Team Contribution:
+# Team Contribution:
+
 The sign-in and Sign-up was done by William D Hoang (15)-100%
 The public chat was done by Khalid Dhabbah (12)-100%
 The contact from the address book was done by Henri V. Ho (40)-100%
